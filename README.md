@@ -1,0 +1,2 @@
+# fu_agent_online_smoke_20260520T063214Z
+Temporary smoke test repository
